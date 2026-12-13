@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="New-Project" alt="Icy Games - VR Game Development" width="100%">
+  <img src="New-Project.png" alt="Icy Games - VR Game Development" width="100%">
 </p>
 
 <h1 align="center">ICY</h1>
